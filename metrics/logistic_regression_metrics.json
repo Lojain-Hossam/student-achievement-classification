@@ -1,0 +1,81 @@
+{
+  "train_accuracy": 0.96615,
+  "test_accuracy": 0.970737,
+  "test_precision_macro": 0.97341,
+  "test_recall_macro": 0.963989,
+  "test_f1_macro": 0.968518,
+  "test_f1_weighted": 0.97065,
+  "per_class": {
+    "Low": {
+      "precision": 0.976077,
+      "recall": 0.93578,
+      "f1-score": 0.955504,
+      "support": 218.0
+    },
+    "Medium": {
+      "precision": 0.964815,
+      "recall": 0.984877,
+      "f1-score": 0.974743,
+      "support": 529.0
+    },
+    "High": {
+      "precision": 0.979339,
+      "recall": 0.971311,
+      "f1-score": 0.975309,
+      "support": 244.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      204,
+      14,
+      0
+    ],
+    [
+      3,
+      521,
+      5
+    ],
+    [
+      2,
+      5,
+      237
+    ]
+  ],
+  "model": "Logistic Regression",
+  "hyperparameters_varied": [
+    "C",
+    "l1_ratio"
+  ],
+  "best_hyperparameters": {
+    "C": 10,
+    "l1_ratio": 0.5
+  },
+  "cv_accuracy": 0.96419,
+  "feature_set": "Correlation filter (19)",
+  "features": [
+    "Study_Effort",
+    "Attendance",
+    "Hours_Studied",
+    "Home_Support",
+    "Access_to_Resources",
+    "Previous_Scores",
+    "Tutoring_Sessions",
+    "Parental_Involvement",
+    "Parental_Education_Level",
+    "Distance_from_Home",
+    "Peer_Influence",
+    "Learning_Disabilities",
+    "Motivation_Level",
+    "Family_Income",
+    "Teacher_Quality",
+    "Extracurricular_Activities",
+    "Internet_Access",
+    "Commute_Mode_Walk",
+    "Physical_Activity"
+  ],
+  "seed": 42,
+  "cv_folds": 5,
+  "train_size": 5613,
+  "test_size": 991
+}

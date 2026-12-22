@@ -1,0 +1,68 @@
+{
+  "train_accuracy": 0.849813,
+  "test_accuracy": 0.829465,
+  "test_precision_macro": 0.847784,
+  "test_recall_macro": 0.795251,
+  "test_f1_macro": 0.816768,
+  "test_f1_weighted": 0.827819,
+  "per_class": {
+    "Low": {
+      "precision": 0.830688,
+      "recall": 0.720183,
+      "f1-score": 0.771499,
+      "support": 218.0
+    },
+    "Medium": {
+      "precision": 0.801336,
+      "recall": 0.907372,
+      "f1-score": 0.851064,
+      "support": 529.0
+    },
+    "High": {
+      "precision": 0.91133,
+      "recall": 0.758197,
+      "f1-score": 0.82774,
+      "support": 244.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      157,
+      61,
+      0
+    ],
+    [
+      31,
+      480,
+      18
+    ],
+    [
+      1,
+      58,
+      185
+    ]
+  ],
+  "model": "KNN",
+  "hyperparameters_varied": [
+    "n_neighbors",
+    "weights"
+  ],
+  "best_hyperparameters": {
+    "n_neighbors": 25,
+    "weights": "uniform"
+  },
+  "cv_accuracy": 0.833956,
+  "feature_set": "Genetic algorithm (6)",
+  "features": [
+    "Hours_Studied",
+    "Attendance",
+    "Previous_Scores",
+    "Tutoring_Sessions",
+    "Study_Effort",
+    "Home_Support"
+  ],
+  "seed": 42,
+  "cv_folds": 5,
+  "train_size": 5613,
+  "test_size": 991
+}
